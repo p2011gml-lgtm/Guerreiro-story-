@@ -200,12 +200,18 @@ function renderizarMontador() {
     faixa.classList.add(faixa.dataset.animacao || "girar-esquerda");
 
     const preview = area.querySelector(`[data-preview="${tipo}"]`);
-    if (preview) {
-      preview.classList.remove("troca-preview");
-      void preview.offsetWidth;
-      preview.src = opcao.imagem;
-      preview.classList.add("troca-preview");
-    }
+const cortina = area.querySelector(`[data-cortina="${tipo}"]`);
+
+if (preview && cortina) {
+  cortina.classList.remove("animando");
+  void cortina.offsetWidth;
+
+  cortina.classList.add("animando");
+
+  setTimeout(() => {
+    preview.src = opcao.imagem;
+  }, 500);
+}
 
     const detalhes = area.querySelector(`[data-detalhes="${tipo}"]`);
     const chaveCor = tipo === "cima" ? "corCima" : "corBaixo";

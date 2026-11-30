@@ -290,3 +290,12 @@ button:disabled {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ALINHAMENTO DAS REGATAS PRETA E BRANCA */
+#lista-categorias .cartao-produto[data-produto="regata"] img[src*="12_1000073887"] {
+  transform: translateX(-8px) !important;
+}
+
+#lista-categorias .cartao-produto[data-produto="regata"] img[src*="14_1000073887"] {
+  transform: translateX(8px) !important;
+}

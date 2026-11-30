@@ -4536,7 +4536,12 @@ html {
   width: calc((100% - 16px) / 2);
   justify-self: center;
 }
-
+/* Bermuda Jeans centralizada no final dos shorts e bermudas */
+#lista-categorias > .cartao-produto[data-produto="bermuda-jeans"] {
+  grid-column: 1 / -1;
+  width: calc((100% - 16px) / 2);
+  justify-self: center;
+}
 /* Espaço antes dos shorts */
 #lista-categorias > .cartao-produto[data-produto="short-linho"] {
   margin-top: 24px;

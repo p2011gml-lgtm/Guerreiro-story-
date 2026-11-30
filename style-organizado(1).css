@@ -337,6 +337,52 @@ button:disabled {
     width: calc(200% + 12px);
   }
 }
+/* CORTINAS INDIVIDUAIS DO MONTADOR */
+#pecas-para-montar .preview-peca {
+  position: relative;
+  width: 48%;
+  height: 185px;
+  overflow: hidden;
+  flex: 0 0 48%;
+}
+
+#pecas-para-montar .preview-peca img {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  object-fit: contain;
+}
+
+#pecas-para-montar .cortina-preview {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: #050505;
+  transform: translateY(-101%);
+  pointer-events: none;
+}
+
+#pecas-para-montar .cortina-preview.animando {
+  animation: cortina-individual 1.2s ease-in-out forwards;
+}
+
+@keyframes cortina-individual {
+  0% {
+    transform: translateY(-101%);
+  }
+  42%, 58% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(101%);
+  }
+}
+
+@media (max-width: 600px) {
+  #pecas-para-montar .preview-peca {
+    height: 185px;
+  }
+}
 /* ALINHAMENTO DAS REGATAS PRETA E BRANCA */
 #lista-categorias .cartao-produto[data-produto="regata"] img[src*="12_1000073887"] {
   transform: translateX(-8px) !important;

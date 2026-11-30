@@ -154,9 +154,15 @@ function renderizarMontador() {
       <section class="novo-provador">
         <span>SEU LOOK</span>
         <div class="novo-preview">
-          <img data-preview="cima" alt="Parte de cima">
-          <img data-preview="baixo" alt="Parte de baixo">
-        </div>
+  <div class="preview-peca">
+    <img data-preview="cima" alt="Parte de cima">
+    <span class="cortina-preview" data-cortina="cima"></span>
+  </div>
+  <div class="preview-peca">
+    <img data-preview="baixo" alt="Parte de baixo">
+    <span class="cortina-preview" data-cortina="baixo"></span>
+  </div>
+</div>
         <p data-nome-look>Escolha suas peças</p>
       </section>
 

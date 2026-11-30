@@ -819,22 +819,14 @@ function renderizarCatalogo() {
   const listaCategorias = document.getElementById("lista-categorias");
   if (!listaCategorias) return;
 
-  const ordemPersonalizada = [
-  "camisa-tech-social",
-  "camisa-chill-touch",
-  "camisa-zara",
-  "tshirt-texturada",
-  "tshirt-trico"
-];
-
-listaCategorias.innerHTML = [...produtos]
+  listaCategorias.innerHTML = [...produtos]
   .sort((a, b) => {
     const pos = produto => {
-      const indice = ordemPersonalizada.indexOf(produto.id);
-
-      if (indice !== -1) return indice;
+      if (produto.id === "tshirt-trico") return 9;
 
       if (["Shorts", "Bermudas"].includes(produto.categoria)) return 10;
+
+      if (["Camisas", "T-shirts", "Regatas"].includes(produto.categoria)) return 0;
 
       return 5;
     };

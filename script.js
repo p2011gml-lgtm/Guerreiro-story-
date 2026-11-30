@@ -231,14 +231,21 @@ function renderizarMontador() {
     `;
   }
 
-  function atualizarTudo() {
+  function atualizarTudo(tipoAtualizado = null) {
+  if (tipoAtualizado) {
+    atualizar(tipoAtualizado);
+  } else {
     atualizar("cima");
     atualizar("baixo");
-    const cima = partes.cima[selecao.cima];
-    const baixo = partes.baixo[selecao.baixo];
-    area.querySelector("[data-nome-look]").textContent =
-      `${cima.nome} + ${baixo.nome}`;
-    atualizarResumoMontagem();
+  }
+
+  const cima = partes.cima[selecao.cima];
+  const baixo = partes.baixo[selecao.baixo];
+
+  area.querySelector("[data-nome-look]").textContent =
+    `${cima.nome} + ${baixo.nome}`;
+
+  atualizarResumoMontagem();
   }
 
   area.addEventListener("click", evento => {

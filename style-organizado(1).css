@@ -299,3 +299,41 @@ button:disabled {
 #lista-categorias .cartao-produto[data-produto="regata"] img[src*="14_1000073887"] {
   transform: translateX(8px) !important;
 }
+
+/* DIVISÓRIA LED ENTRE CAMISAS E SHORTS */
+#lista-categorias > .cartao-produto[data-produto="short-linho"] {
+  position: relative;
+  margin-top: 42px !important;
+}
+
+#lista-categorias > .cartao-produto[data-produto="short-linho"]::before {
+  content: "";
+  position: absolute;
+  width: 180%;
+  height: 2px;
+  left: -40%;
+  top: -23px;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #8a6425,
+    #ffe2a0,
+    #ffffff,
+    #ffe2a0,
+    #8a6425,
+    transparent
+  );
+  background-size: 200% 100%;
+  box-shadow: 0 0 5px #d6a94f, 0 0 10px #d6a94f;
+  animation: ledDivisoria 3s linear infinite;
+}
+
+@keyframes ledDivisoria {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}

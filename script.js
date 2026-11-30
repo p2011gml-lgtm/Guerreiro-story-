@@ -286,7 +286,7 @@ if (imagemPreview) {
       selecao[tipo] = (selecao[tipo] + Number(mover.dataset.passo) + lista.length) % lista.length;
       selecao[tipo === "cima" ? "corCima" : "corBaixo"] = 0;
       selecao[tipo === "cima" ? "tamanhoCima" : "tamanhoBaixo"] = "";
-      atualizarTudo();
+      atualizarTudo(tipo);
     }
 
     if (ir) {
@@ -294,7 +294,7 @@ if (imagemPreview) {
       selecao[tipo] = Number(ir.dataset.indice);
       selecao[tipo === "cima" ? "corCima" : "corBaixo"] = 0;
       selecao[tipo === "cima" ? "tamanhoCima" : "tamanhoBaixo"] = "";
-      atualizarTudo();
+      atualizarTudo(tipo);
     }
 
     if (abrir) {

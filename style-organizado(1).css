@@ -291,6 +291,52 @@ button:disabled {
   }
 }
 
+/* DIVISÃO ENTRE CAMISAS E SHORTS */
+#lista-categorias > .cartao-produto[data-produto="short-linho"],
+#lista-categorias > .cartao-produto[data-produto="short-mauricinho"] {
+  margin-top: 38px !important;
+}
+
+/* FITA LED DOURADA */
+#lista-categorias > .cartao-produto[data-produto="short-linho"] {
+  position: relative;
+}
+
+#lista-categorias > .cartao-produto[data-produto="short-linho"]::before {
+  content: "";
+  position: absolute;
+  top: -23px;
+  left: 0;
+  width: calc(200% + 16px);
+  height: 2px;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #9b702e,
+    #fff0bd,
+    #ffffff,
+    #fff0bd,
+    #9b702e,
+    transparent
+  );
+  background-size: 200% 100%;
+  box-shadow: 0 0 5px #d6a94f, 0 0 9px #d6a94f;
+  animation: ledDivisoria 3s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes ledDivisoria {
+  from { background-position: 100% 0; }
+  to { background-position: -100% 0; }
+}
+
+/* AJUSTE DA FITA NO CELULAR */
+@media (max-width: 600px) {
+  #lista-categorias > .cartao-produto[data-produto="short-linho"]::before {
+    width: calc(200% + 12px);
+  }
+}
 /* ALINHAMENTO DAS REGATAS PRETA E BRANCA */
 #lista-categorias .cartao-produto[data-produto="regata"] img[src*="12_1000073887"] {
   transform: translateX(-8px) !important;

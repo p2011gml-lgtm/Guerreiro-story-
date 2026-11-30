@@ -823,6 +823,7 @@ function renderizarCatalogo() {
   .sort((a, b) => {
     const pos = produto => {
       if (produto.id === "tshirt-trico") return 9;
+       if (produto.id === "bermuda-jeans") return 11;
 
       if (["Shorts", "Bermudas"].includes(produto.categoria)) return 10;
 

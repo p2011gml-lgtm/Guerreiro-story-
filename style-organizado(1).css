@@ -392,3 +392,19 @@ button:disabled {
   transform: translateX(8px) !important;
 }
 
+/* ALINHAMENTO DAS BERMUDAS JEANS NO MONTAR LOOK */
+
+/* Bermuda preta */
+#pecas-para-montar .novo-preview img[data-preview="baixo"][src*="bermuda_jeans_preta"] {
+  transform: translateX(18px) !important;
+}
+
+/* Bermuda azul-clara */
+#pecas-para-montar .novo-preview img[data-preview="baixo"][src*="bermuda_jeans_azul_claro"] {
+  transform: translateX(18px) !important;
+}
+
+/* Bermuda azul, modelo 4 */
+#pecas-para-montar .novo-preview img[data-preview="baixo"][src*="bermuda_jeans_azul_modelo_4"] {
+  transform: translateX(-18px) !important;
+}
